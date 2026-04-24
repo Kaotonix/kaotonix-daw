@@ -277,3 +277,39 @@ body {
     height: 92px;
   }
 }
+
+@media (hover: none) and (pointer: coarse) {
+  .tracks-panel {
+    --controls-width: 156px;
+  }
+
+  .track-row {
+    min-height: 68px;
+  }
+
+  .track-controls {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 8px;
+  }
+
+  .track-name {
+    min-width: 0;
+    font-size: 0.72rem;
+  }
+
+  .track-buttons {
+    width: 100%;
+    gap: 5px;
+  }
+
+  .mini-button {
+    flex: 1;
+    min-width: 0;
+    text-align: center;
+    font-size: 0.61rem;
+    padding: 4px 6px;
+  }
+}
