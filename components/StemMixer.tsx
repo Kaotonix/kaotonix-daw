@@ -240,7 +240,12 @@ export function StemMixer() {
           </button>
         </div>
 
-        {loading ? <p className="status-text">Loading stems...</p> : null}
+        {loading ? (
+          <div className="status-text is-loading" role="status" aria-live="polite">
+            <p>Loading stems...</p>
+            <p className="status-hint">Usually takes about 15 seconds!</p>
+          </div>
+        ) : null}
         {error ? <p className="status-text is-error">{error}</p> : null}
 
         <div className="tracks-panel">
